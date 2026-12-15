@@ -7,6 +7,10 @@ __pycache__/
 venv/
 env/
 
+# pytest
+.pytest_cache/
+tests/__pycache__/
+
 # IDE
 .idea/
 .vscode/

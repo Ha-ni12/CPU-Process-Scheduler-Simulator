@@ -1,0 +1,5 @@
+# Runtime dependency
+matplotlib>=3.5
+
+# Development / testing
+pytest>=7.0
