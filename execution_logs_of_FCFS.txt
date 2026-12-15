@@ -1,0 +1,31 @@
+Running FCFS Simulation...
+
+--- Execution Log ---
+t=0: P1 starts running
+t=8: P1 completed
+t=8: P2 starts running
+t=12: P2 completed
+t=12: P3 starts running
+t=21: P3 completed
+t=21: P4 starts running
+t=26: P4 completed
+
+--- ASCII Gantt Chart ---
+ ________________ ________ __________________ __________ 
+|       P1       |   P2   |        P3        |    P4    |
+|________________|________|__________________|__________|
+0                8       12                 21         26
+
+
+
+PID    Arr   Burst   Compl   Turnaround   Waiting   Response
+-------------------------------------------------------------
+P1     0     8       8       8            0         0
+P2     1     4       12      11           7         7
+P3     2     9       21      19           10        10
+P4     3     5       26      23           18        18
+
+Average Turnaround Time: 15.25
+Average Waiting Time: 8.75
+Average Response Time: 8.75
+Total Context Switches: 3
